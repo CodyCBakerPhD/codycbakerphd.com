@@ -5,6 +5,7 @@
 - Run the checks under [Verifying a change](#verifying-a-change) before committing and pushing, and make sure they pass.
 - PR titles should be human-readable and in the past tense. They should NOT use conventional commit style.
 - Every commit must include a `Co-Authored-By` trailer identifying the tool and the model that wrote it.
+- In commit messages, PR titles, PR descriptions and comments, never cite another repository's pull request or issue with a plain `github.com` link or an `owner/repo#N` reference. GitHub turns those into "mentioned this" and "referenced this" events on the cited pull request, which clutters other projects' timelines. Link through `https://redirect.github.com/owner/repo/pull/N` or put the reference in backticks. This applies only to GitHub-rendered text, not to `evidence` links in records.
 
 ## Versioning
 
