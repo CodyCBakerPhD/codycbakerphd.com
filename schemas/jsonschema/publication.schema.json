@@ -1070,7 +1070,7 @@
             "type": "string"
         }
     },
-    "$id": "https://raw.githubusercontent.com/CodyCBakerPhD/website/main/schemas/records",
+    "$id": "https://raw.githubusercontent.com/CodyCBakerPhD/codycbakerphd.com/main/schemas/records",
     "$schema": "https://json-schema.org/draft/2019-09/schema",
     "additionalProperties": false,
     "description": "A scholarly work: an article, a conference presentation or a workshop. Each record is one JSON file under publications/.",
@@ -1195,6 +1195,6 @@
     ],
     "title": "records",
     "type": "object",
-    "version": "0.9.0"
+    "version": "0.9.1"
 }
 
