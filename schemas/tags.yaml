@@ -1,4 +1,4 @@
-id: https://raw.githubusercontent.com/CodyCBakerPhD/website/main/schemas/tags
+id: https://raw.githubusercontent.com/CodyCBakerPhD/codycbakerphd.com/main/schemas/tags
 name: tags
 title: Tags
 description: >-
@@ -12,7 +12,7 @@ description: >-
 prefixes:
   linkml: https://w3id.org/linkml/
   schema: http://schema.org/
-  records: https://raw.githubusercontent.com/CodyCBakerPhD/website/main/schemas/records/
+  records: https://raw.githubusercontent.com/CodyCBakerPhD/codycbakerphd.com/main/schemas/records/
 
 default_prefix: records
 default_range: string

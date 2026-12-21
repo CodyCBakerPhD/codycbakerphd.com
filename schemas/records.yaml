@@ -1,4 +1,4 @@
-id: https://raw.githubusercontent.com/CodyCBakerPhD/website/main/schemas/records
+id: https://raw.githubusercontent.com/CodyCBakerPhD/codycbakerphd.com/main/schemas/records
 name: records
 title: Records Schema
 description: >-
@@ -11,14 +11,14 @@ description: >-
   cite evidence from outside the site and name one another, such as a
   publication naming the project it is about. The vocabulary of tags is in
   tags.yaml, which this schema imports.
-version: 0.9.0
+version: 0.9.1
 
 prefixes:
   linkml: https://w3id.org/linkml/
   schema: http://schema.org/
   CiTO: http://purl.org/spar/cito/
   dcterms: http://purl.org/dc/terms/
-  records: https://raw.githubusercontent.com/CodyCBakerPhD/website/main/schemas/records/
+  records: https://raw.githubusercontent.com/CodyCBakerPhD/codycbakerphd.com/main/schemas/records/
 
 default_prefix: records
 default_range: string
