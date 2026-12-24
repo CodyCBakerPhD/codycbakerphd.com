@@ -5,7 +5,7 @@ import { renderGrid, type CardGrid } from "./grid.ts";
 import { escapeHtml, indent, renderCard, renderParagraphs } from "./html.ts";
 import type { RecordEntry } from "./records.ts";
 import { searchAttribute, yearOf, type SearchConfig } from "./search.ts";
-import { renderTags } from "./tags.ts";
+import { renderLabelHalves, renderTags } from "./tags.ts";
 
 /** The site owner's name as it appears in author lists, shown in bold. */
 const OWNER = "C. Baker";
@@ -51,12 +51,18 @@ export const publicationSearch: SearchConfig<Publication> = {
   ],
 };
 
+/** A label reading "DOI | 10.25080/cehj4257" that links to the work. It looks like a tag, but does not filter the page. */
+function renderDoi(doi: string): string {
+  const name = doi.replace("https://doi.org/", "");
+  return `<a class="tag tag-doi" href="${escapeHtml(doi)}">${renderLabelHalves("DOI", escapeHtml(name))}</a>`;
+}
+
 function renderPublication({ id, record: publication, references }: RecordEntry<Publication>): string[] {
   const citation = [
     `${formatAuthors(publication.authors, publication.et_al ?? false)} (${escapeHtml(publication.date.slice(0, 4))}).`,
     `<em>${escapeHtml(sentence(publication.name))}</em>`,
     escapeHtml(sentence(publication.venue)) + (publication.note ? ` ${escapeHtml(sentence(publication.note))}` : ""),
-    ...(publication.doi ? [`<a href="${escapeHtml(publication.doi)}">DOI</a>`] : []),
+    ...(publication.doi ? [renderDoi(publication.doi)] : []),
   ];
   const lines = ['<div class="card-line">', ...indent(citation), "</div>"];
   if (publication.description) {

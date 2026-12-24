@@ -19,6 +19,13 @@ export function checkTags(tags: readonly string[]): string[] {
   return duplicates(tags).map((tag) => `/tags lists "${tag}" more than once`);
 }
 
+/** The two halves of a label reading "theme | name", both already HTML. */
+export function renderLabelHalves(theme: string, name: string): string {
+  // The space between the halves is not rendered (the label is a flex box),
+  // but keeps them apart in the text the search matches against.
+  return `<span class="tag-theme">${theme}</span> <span class="tag-name">${name}</span>`;
+}
+
 /**
  * Renders tags as one row of labels reading "theme | tag", sorted by theme.
  * Each label is a toggle button the page's search (src/ts/search.ts) filters by.
@@ -30,12 +37,7 @@ export function renderTags(tags: readonly string[]): string[] {
     ...sorted.map((tag) => {
       const escaped = escapeHtml(tag);
       const { key, name } = splitTag(escaped);
-      // The space between the halves is not rendered (the label is a flex box),
-      // but keeps them apart in the text the search matches against.
-      return (
-        `\t<button type="button" class="tag tag-${key}" data-tag="${escaped}" aria-pressed="false">` +
-        `<span class="tag-theme">${key}</span> <span class="tag-name">${name}</span></button>`
-      );
+      return `\t<button type="button" class="tag tag-${key}" data-tag="${escaped}" aria-pressed="false">${renderLabelHalves(key, name)}</button>`;
     }),
     "</div>",
   ];

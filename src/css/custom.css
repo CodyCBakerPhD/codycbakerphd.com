@@ -1083,6 +1083,35 @@ body:has(.card-grid) {
     background: var(--tag-color);
 }
 
+/* A publication's DOI, at the end of its citation, looks like a tag but is a
+   link, so it takes the links' color rather than a tag theme's. One too long
+   for the narrowest phones wraps, so its corners fit one line or more. */
+.work .work-list .card-line a.tag-doi {
+    --tag-color: var(--link);
+    --tag-on-color: var(--card-bg);
+    max-width: 100%;
+    padding: 0;
+    font-size: 0.8em;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    border: 1px solid var(--tag-color);
+    border-radius: 12px;
+}
+
+.work .tag-doi .tag-theme {
+    flex: none;
+}
+
+/* The same fills in both themes: the links' color is bright in the dark theme,
+   where the stronger ones tags get there would leave too little contrast. */
+.work .work-list a.tag-doi .tag-name {
+    background: color-mix(in srgb, var(--tag-color) 16%, var(--card-bg));
+}
+
+.work .work-list a.tag-doi:hover .tag-name {
+    background: color-mix(in srgb, var(--tag-color) 32%, var(--card-bg));
+}
+
 /* One step of the viridis palette per theme, in display order, so it stays
    distinguishable with color vision deficiencies. Text on the darker half is
    white and on the lighter half near-black, each at 4.5:1 contrast or more. */

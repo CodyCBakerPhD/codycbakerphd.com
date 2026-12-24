@@ -1,6 +1,6 @@
 {
   "schema_version": "0.3.0",
-  "record_version": "0.2.0",
+  "record_version": "0.3.0",
   "name": "Neurosift: DANDI exploration and NWB visualization in the browser",
   "kind": "article",
   "authors": [
@@ -11,6 +11,7 @@
   ],
   "date": "2024",
   "venue": "Journal of Open Source Software, vol. 9, no. 97, p. 6590, 2024",
+  "doi": "https://doi.org/10.21105/joss.06590",
   "about": [
     "projects/neurosift"
   ],

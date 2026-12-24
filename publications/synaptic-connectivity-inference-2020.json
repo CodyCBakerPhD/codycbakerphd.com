@@ -1,6 +1,6 @@
 {
   "schema_version": "0.2.0",
-  "record_version": "0.1.0",
+  "record_version": "0.2.0",
   "name": "Inference of synaptic connectivity and external variability in neural microcircuits",
   "kind": "article",
   "authors": [
@@ -12,6 +12,7 @@
   ],
   "date": "2020",
   "venue": "Journal of Computational Neuroscience, vol. 48, pp. 123–147, 2020",
+  "doi": "https://doi.org/10.1007/s10827-020-00739-4",
   "description": [
     "This paper made up the bulk of my doctoral thesis which explores the relationship between anatomical synaptic connectivity and observed spike train correlations in biophysically realistic systems of spiking neurons."
   ],
