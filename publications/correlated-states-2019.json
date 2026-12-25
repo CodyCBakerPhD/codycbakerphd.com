@@ -1,6 +1,6 @@
 {
   "schema_version": "0.2.0",
-  "record_version": "0.1.0",
+  "record_version": "0.2.0",
   "name": "Correlated states in balanced neuronal networks",
   "kind": "article",
   "authors": [
@@ -11,6 +11,7 @@
   ],
   "date": "2019",
   "venue": "Physical Review E, vol. 99, no. 5, p. 052 414, 2019",
+  "doi": "https://doi.org/10.1103/PhysRevE.99.052414",
   "description": [
     "My very first publication - mathematically derives the asymptotic scaling for spike count correlations in balanced networks of spiking neurons."
   ],
