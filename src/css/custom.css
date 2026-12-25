@@ -1092,6 +1092,7 @@ body:has(.card-grid) {
     max-width: 100%;
     padding: 0;
     font-size: 0.8em;
+    font-weight: 400;
     white-space: normal;
     overflow-wrap: anywhere;
     border: 1px solid var(--tag-color);

@@ -46,7 +46,7 @@ A record's file name is its ID, and its card on the page takes the same ID, so `
 IDs are lowercase kebab-case, words of letters and digits joined by hyphens such as `visual-coding-ophys`, the form other records name them by, and the build fails on a file named any other way.
 Selecting a card, anywhere but on its links and tags, or the link icon in its top right corner, puts its ID in the page's URL and highlights it, without scrolling, so the address bar holds a link to that card ([`src/ts/cards.ts`](../src/ts/cards.ts)).
 The Publications section groups its records under a heading per `kind` (article, presentation or workshop), keeping the display order within each group, which has a grid of its own.
-A publication's `doi` is shown at the end of its citation as a label with the DOI itself, such as `DOI 10.25080/cehj4257`, which links to it.
+A publication's `doi` is shown at the end of its citation as a label reading `DOI | 10.25080/cehj4257`, which links to the work.
 The full CV prints the same DOI.
 
 A summary is the few paragraphs that introduce the site's owner, written in implied first person.
